@@ -2,9 +2,10 @@
   {
     "title": "Verifiable Text-to-SQL Agent for Open-Source Trends",
     "year": "2026",
-    "place": "Harvard AC215 (MLOps) Project",
+    "place": "FOMOsavior · Harvard AC215 (MLOps) Project",
     "alt": "Text-to-SQL LLM agent",
-    "description": "Building an LLM agent in a rule-based harness that turns natural-language questions into validated SQL over GitHub, Hacker News, and PyPI data, with data-quality safeguards and a 100+ question execution-based benchmark comparing a LoRA-fine-tuned Qwen3 model against a hosted-LLM baseline. Deployed on GCP with Docker, Kubernetes, and CI/CD."
+    "description": "Built an LLM agent that turns natural-language questions into validated, read-only SQL over versioned GitHub, Hacker News and PyPI data, with RAG, clarify/refuse paths and data-quality safeguards. LoRA-fine-tuned Gemini 3.5 Flash in a Vertex AI Pipeline tracked in W&B (val loss −34%), evaluated on a 500+ question benchmark, and deployed the FastAPI service and frontend on Cloud Run with Docker, Cloud Logging alerts and CI on GitHub Actions.",
+    "link": "https://github.com/KaijieZhang0831/AC215_FOMOsavior"
   },
   {
     "title": "Accent Recognition with Wav2Vec2 (PyTorch)",
@@ -19,13 +20,13 @@
     "year": "2024",
     "place": "Knight Lab, UC San Diego",
     "alt": "Sleep and gut microbiome",
-    "description": "Built end-to-end Python pipelines harmonizing 12 sleep variables with high-dimensional sparse microbiome features for 5,200+ samples. Engineered features with log-ratio transforms and PCA, trained random-forest classifiers with SMOTE, and improved 5-fold CV accuracy from 27% to 71% (AUC = 0.78); used Bayesian variational inference to quantify uncertainty."
+    "description": "Built an end-to-end pipeline to study whether gut microbiome composition predicts sleep outcomes for 5,200+ participants. Engineered log-ratio and PCA features and trained random forests with SMOTE, improving 5-fold CV accuracy from 27% to 71% against logistic regression and XGBoost baselines; used feature importance to find the top 10 predictive taxa."
   },
   {
     "title": "GWAS Pipeline Validation",
     "year": "2025",
     "place": "UCSD Health",
-    "description": "Validated a genome-wide association pipeline on ~2,000 legacy samples re-sequenced with a newer method, running 245K+ genetic variants on HPC clusters (Python, R). Applied R²-based validation and Liftover conversion to align genome assemblies, reaching >98% coordinate match accuracy across five reference versions.",
+    "description": "Validated a genome-wide association pipeline on ~2,000 re-sequenced samples, running 245K+ genetic variants on HPC clusters (Python, R). Used R²-based validation and LiftOver with Python and Bash to align 5 genome reference versions (>98% coordinate match) and cut pipeline runtime by 30%.",
     "link": "https://docs.google.com/presentation/d/1fKUkvOhfichny1u1WjutFg9mAWsWwrmTwuxyZYUJg_0/edit?slide=id.g372ab42eeb9_0_892#slide=id.g372ab42eeb9_0_892"
   },
   {

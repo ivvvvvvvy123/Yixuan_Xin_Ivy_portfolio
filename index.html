@@ -79,8 +79,8 @@
             <article class="entry">
                 <img class="org-logo" src="images/logos/harvard.png" alt="Harvard University logo" loading="lazy">
                 <div class="entry-body">
-                <h4>Harvard University <span class="when">Expected Dec. 2027 | Boston, MA</span></h4>
-                <p class="role">M.S. in Health Data Science</p>
+                <h4>Harvard University <span class="when">Aug. 2026 – Dec. 2027 (Expected) | Boston, MA</span></h4>
+                <p class="role">M.S. in Health Data Science <span class="gpa">25% Tuition Grant</span></p>
                 <p><strong>Courses:</strong> Advanced Practical Data Science (MLOps), Statistical Inference, Computing for Big Data, Introduction to Epidemiology and Causal Inference, Intro to Data Science</p>
             </div>
             </article>
@@ -88,8 +88,8 @@
                 <img class="org-logo" src="images/logos/ucsd.png" alt="UC San Diego logo" loading="lazy">
                 <div class="entry-body">
                 <h4>University of California, San Diego <span class="when">Aug. 2022 – Jun. 2026 | San Diego, CA</span></h4>
-                <p class="role">B.S. in Cognitive Science (Machine Learning specialization) and Neuroscience <span class="gpa">GPA 3.91/4.0</span></p>
-                <p><strong>Honors:</strong> Cum Laude, Halıcıoğlu Data Science Institute (HDSI) Undergraduate Scholarship; 4 years UCSD Provost Honors</p>
+                <p class="role">B.S. in Cognitive Science (Machine Learning specialization); B.S. in Neuroscience <span class="gpa">GPA 3.91/4.0</span></p>
+                <p><strong>Honors:</strong> Cum Laude, Halıcıoğlu Data Science Institute Undergraduate Scholarship ($2,000), UCSD Provost Honors (4 years)</p>
             </div>
             </article>
 
@@ -101,9 +101,9 @@
                 <p class="org-blurb">A microbiome research lab at UC San Diego · gut microbiome · multi-omics · machine learning · open-source tools (QIIME 2)</p>
                 <p class="role">Data Science Research Assistant</p>
                 <ul>
-                    <li>Built end-to-end Python pipelines to clean, merge, and harmonize 12 sleep variables with high-dimensional sparse features for 5,200+ samples; ran EDA to flag missingness and distribution shifts.</li>
-                    <li>Engineered features from sparse compositional data using log-ratio transforms and PCA; trained random-forest classifiers to predict sleep, using SMOTE to correct severe class imbalance.</li>
-                    <li>Evaluated models with 5-fold cross-validation, improving accuracy from 27% to 71% (AUC = 0.78); applied Bayesian variational inference to quantify uncertainty, showing features explained 18%+ of outcome variance.</li>
+                    <li>Built an end-to-end analysis pipeline to study whether gut microbiome composition predicts sleep outcomes, cleaning and harmonizing 12 sleep measures with sparse, high-dimensional features from 5,200+ participants.</li>
+                    <li>Improved accuracy from 27% to 71% (5-fold CV) on an imbalanced sleep-outcome task by engineering log-ratio and PCA features and training random forests with SMOTE, benchmarked against logistic regression and XGBoost.</li>
+                    <li>Ran feature-importance analysis on tree-based models to identify the top 10 predictive microbial taxa features; visualized distributions with seaborn boxplots and quantified uncertainty with Bayesian variational inference.</li>
                 </ul>
             </div>
             </article>
@@ -114,40 +114,34 @@
                 <p class="org-blurb">UC San Diego’s academic health system · patient care · biomedical research · genomics</p>
                 <p class="role">Data Analyst Intern</p>
                 <ul>
-                    <li>Validated previous genome-wide association pipeline on ~2,000 legacy samples re-sequenced with a newer method,
-                        running 245K+ genetic variants on HPC clusters (Python, R) to test whether results held on new data.</li>
-                    <li>Applied R²-based validation and LiftOver conversion to align multiple genome assemblies, achieving >98%
-                        coordinate match accuracy across five reference versions</li>
-                    <li>Performed root-cause analysis of missing inputs and version-related pipeline failures with tool developers and
-                        researchers, documenting findings to support reproducible reruns.</li>
+                    <li>Validated previous genome-wide association pipeline on ~2,000 legacy samples re-sequenced with a newer method, running 245K+ genetic variants on HPC clusters (Python, R) to test whether results held on new data.</li>
+                    <li>Applied R²-based validation and LiftOver conversion with Python and Bash scripts to align genome assemblies across 5 reference versions, achieving &gt;98% coordinate match accuracy and cutting pipeline runtime by 30%.</li>
+                    <li>Performed root-cause analysis of missing inputs and version-related pipeline failures with tool developers, built a regression-based fallback for missing references and wrote a data dictionary for reproducible reruns.</li>
                 </ul>
             </div>
             </article>
             <article class="entry">
                 <img class="org-logo" src="images/logos/cas.png" alt="Chinese Academy of Sciences logo" loading="lazy">
                 <div class="entry-body">
-                <h4><a class="org" href="http://english.ia.cas.cn/" target="_blank" rel="noopener"> Institute of Automation Chinese Academy of Sciences</a> <span class="when">Jun. 2023 – Sep. 2023 | Beijing, China</span></h4>
+                <h4><a class="org" href="http://english.ia.cas.cn/" target="_blank" rel="noopener">Institute of Automation, Chinese Academy of Sciences</a> <span class="when">Jun. 2023 – Sep. 2023 | Beijing, China</span></h4>
                 <p class="org-blurb">China’s national research institute for AI · artificial intelligence · intelligent systems · human–AI interaction</p>
                 <p class="role">Data Analytics Intern</p>
                 <ul>
-                    <li>Built a reusable pandas survey-analysis workflow to identify product features associated with user satisfaction in
-                        an AI-assisted strategy simulation and assess scale reliability (Cronbach’s α = 0.83, above the 0.7 standard).</li>
-                    <li>Translated findings into prioritized recommendations for the dev team: flagged replay as the lowest-rated, most
-                        divisive feature (3.1/5), surfaced 87% user demand for formation and speed controls, and categorized AI bugs.</li>
-                    <li> Redesigned evaluation survey into an 11-dimension metric framework for AI teammates (decision quality,
-                        adaptability), synthesized 30+ studies and revised inconsistent scales and conditional follow-ups for future testing.</li>
+                    <li>Built a reusable pandas survey-analysis workflow to identify product features associated with user satisfaction in an AI-assisted strategy simulation and assess scale reliability (Cronbach’s α = 0.83, above the 0.7 standard).</li>
+                    <li>Translated findings into prioritized recommendations for the dev team: flagged replay as the lowest-rated, most divisive feature (3.1/5), surfaced 87% user demand for formation and speed controls, and categorized AI bugs.</li>
+                    <li>Redesigned evaluation survey into an 11-dimension metric framework for AI teammates (decision quality, adaptability), synthesized 30+ studies and revised inconsistent scales and conditional follow-ups for future testing.</li>
                 </ul>
             </div>
             </article>
 
             <h3 class="subhead">Featured Projects</h3>
             <article>
-                <h4>Verifiable Text-to-SQL Agent for Open-Source Trends <span class="when">Sep. 2026 – Present</span></h4>
-                <p><em>Harvard AC215 (MLOps) Project</em></p>
+                <h4><a class="org" href="https://github.com/KaijieZhang0831/AC215_FOMOsavior" target="_blank" rel="noopener" title="FOMOsavior on GitHub">Verifiable Text-to-SQL Agent for Open-Source Trends</a> <span class="when">Sep. 2026 – Present</span></h4>
+                <p class="role">FOMOsavior · Harvard AC215 (MLOps) Project</p>
                 <ul>
-                    <li>Building an LLM agent in a rule-based harness that turns natural-language questions into validated SQL over GitHub, Hacker News, and PyPI data, asking for clarification or refusing when the data cannot support an answer.</li>
-                    <li>Designing data-quality safeguards for multi-source event data, including a registry of known metric-definition breaks, anomaly flags for star bursts, and source and freshness tracking on every stored value.</li>
-                    <li>Developing a 100+ question execution-based benchmark to compare a LoRA-fine-tuned Qwen3 model against a hosted-LLM baseline, with deployment on GCP using Docker, Kubernetes, and CI/CD.</li>
+                    <li>Built an LLM agent that turns natural-language questions into validated, read-only SQL over versioned GitHub, HN and PyPI data, with RAG, clarify/refuse paths and data-quality safeguards.</li>
+                    <li>LoRA-fine-tuned Gemini 3.5 Flash in a Vertex AI Pipeline tracked in W&amp;B (val loss −34%); paired tests on a 500+ question benchmark traced the main failure to planner over-refusal (29%).</li>
+                    <li>Deployed the FastAPI service and frontend on Cloud Run with Docker, structured Cloud Logging with latency and error alerts, unit and integration tests, and CI on GitHub Actions.</li>
                 </ul>
             </article>
 
@@ -162,7 +156,7 @@
 
             <h3 class="subhead">Leadership</h3>
             <article>
-                <h4>Lumnus Consulting Junior Enterprise <span class="when">Sep. 2022 – Dec. 2022 | San Diego, CA</span></h4>
+                <h4>Lumnus Consulting (UCSD Student Consulting Organization) <span class="when">Sep. 2022 – Dec. 2022 | San Diego, CA</span></h4>
                 <p class="org-blurb">A student-run consulting organization at UC San Diego · strategy · market research</p>
                 <p class="role">Student Consultant</p>
                 <ul>
@@ -170,11 +164,12 @@
                 </ul>
             </article>
 
-            <h3 class="subhead">Technical Skills</h3>
+            <h3 class="subhead">Skills</h3>
             <ul>
-                <li><strong>Programming:</strong> Python (Pandas, NumPy), SQL, R, Bash</li>
-                <li><strong>Machine Learning &amp; Statistics:</strong> PyTorch, scikit-learn, NLP, ensemble methods, A/B testing, causal inference</li>
-                <li><strong>Platforms &amp; Tools:</strong> Docker, GCP, AWS, Git/GitHub, Linux/Unix, Tableau, D3.js</li>
+                <li><strong>Programming:</strong> Python (pandas, NumPy, SciPy, scikit-learn, PyTorch, FastAPI, Pydantic), SQL, R, Bash, Java, JavaScript (React), HTML/CSS, C++, Excel, MATLAB, Tableau, Power BI, D3.js, CUDA, TensorFlow</li>
+                <li><strong>ML:</strong> Neural Networks, Deep Learning, NLP, Computer Vision, Reinforcement Learning, Distributed Systems</li>
+                <li><strong>Statistics:</strong> Hypothesis Testing, A/B Testing, Causal Inference, Data Wrangling/ETL</li>
+                <li><strong>MLOps &amp; Tools:</strong> Docker, GCP (Vertex AI Pipelines/Kubeflow, Cloud Run, Cloud Logging), Weights &amp; Biases, CI/CD, HPC Clusters, Git/GitHub, Linux/Unix, Jupyter, GPU</li>
             </ul>
         </section>
 
